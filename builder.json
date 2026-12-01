@@ -6,5 +6,6 @@
   "forceUnstable": true,
   "startVersion": "22.0.0",
   "ignoredVersions": [],
-  "extractVersion": "^v(?<version>.*)$"
+  "extractVersion": "^v(?<version>.*)$",
+  "eol": { "product": "nodejs", "stream": "major" }
 }
